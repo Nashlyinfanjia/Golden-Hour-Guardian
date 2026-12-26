@@ -7,6 +7,8 @@ Detect. Verify. Alert.
 
 Project Category: Road Safety and Emergency Response
 
+Hardware Project 
+
 Team: Team Golden guardian 
 
 Institution: Sri Ramakrishna Institute of Technology
