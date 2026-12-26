@@ -1,0 +1,19 @@
+Project Abstract 
+
+PROJECT ABSTRACT
+
+GOLDEN HOUR GUARDIAN
+
+Detect. Verify. Alert.
+
+Road accidents remain a major public safety concern in India. One of the critical challenges following an accident is the delay in seeking emergency assistance, particularly when victims are unconscious, injured or unable to communicate.
+
+Golden Hour Guardian is a wearable emergency alert prototype developed to support faster emergency notification following possible accident-related abnormal movement events. The system uses an Arduino UNO integrated with a motion sensor to continuously monitor movement patterns. When unusual movement is detected, a verification countdown is initiated, allowing the user to cancel a false alert through a push button. If the alert is not cancelled, the system activates a buzzer and LED to provide a local emergency indication.
+
+The prototype also incorporates GPS-assisted location tracking and Bluetooth communication to support location sharing with a paired smartphone, subject to module connectivity and GPS availability.
+
+The primary objective of Golden Hour Guardian is to reduce dependence on manual emergency calls and explore an affordable, accessible technology-based approach to emergency notification.
+
+By combining movement monitoring, alert verification and location assistance, this project aims to contribute towards safer roads and more responsive emergency support systems in India.
+
+Keywords: Road Safety, Wearable Technology, Emergency Alert, Motion Monitoring, GPS, Bluetooth, Arduino UNO.
